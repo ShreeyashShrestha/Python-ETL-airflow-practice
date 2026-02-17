@@ -1,0 +1,23 @@
+[2026-02-05T12:50:24.720+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-02-05T12:50:24.761+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: backfill_etl.end scheduled__2025-12-07T00:00:00+00:00 [queued]>
+[2026-02-05T12:50:24.770+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: backfill_etl.end scheduled__2025-12-07T00:00:00+00:00 [queued]>
+[2026-02-05T12:50:24.770+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 3
+[2026-02-05T12:50:24.785+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): end> on 2025-12-07 00:00:00+00:00
+[2026-02-05T12:50:24.807+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=4446) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-02-05T12:50:24.806+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'backfill_etl', 'end', 'scheduled__2025-12-07T00:00:00+00:00', '--job-id', '982', '--raw', '--subdir', 'DAGS_FOLDER/backfill.py', '--cfg-path', '/tmp/tmp4uplquax']
+[2026-02-05T12:50:24.809+0000] {standard_task_runner.py:64} INFO - Started process 4447 to run task
+[2026-02-05T12:50:24.810+0000] {standard_task_runner.py:91} INFO - Job 982: Subtask end
+[2026-02-05T12:50:24.875+0000] {task_command.py:426} INFO - Running <TaskInstance: backfill_etl.end scheduled__2025-12-07T00:00:00+00:00 [running]> on host deefb0e860d7
+[2026-02-05T12:50:24.991+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='backfill_etl' AIRFLOW_CTX_TASK_ID='end' AIRFLOW_CTX_EXECUTION_DATE='2025-12-07T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-12-07T00:00:00+00:00'
+[2026-02-05T12:50:24.992+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-02-05T12:50:25.010+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-02-05T12:50:25.012+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'echo "loaded:" && cat /tmp/transformed.txt']
+[2026-02-05T12:50:25.025+0000] {subprocess.py:86} INFO - Output:
+[2026-02-05T12:50:25.028+0000] {subprocess.py:93} INFO - loaded:
+[2026-02-05T12:50:25.030+0000] {subprocess.py:93} INFO - raw_data=hello_***
+[2026-02-05T12:50:25.031+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-02-05T12:50:25.032+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-02-05T12:50:25.066+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=backfill_etl, task_id=end, run_id=scheduled__2025-12-07T00:00:00+00:00, execution_date=20251207T000000, start_date=20260205T125024, end_date=20260205T125025
+[2026-02-05T12:50:25.105+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-02-05T12:50:25.131+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-02-05T12:50:25.135+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

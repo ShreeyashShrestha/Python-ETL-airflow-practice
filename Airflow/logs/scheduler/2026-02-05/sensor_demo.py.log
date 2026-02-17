@@ -1,0 +1,221 @@
+[2026-02-05T14:02:23.266+0000] {processor.py:161} INFO - Started process (PID=1558) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:02:23.267+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:02:23.269+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:02:23.269+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:02:23.302+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:02:23.504+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:02:23.503+0000] {override.py:1858} INFO - Created Permission View: can edit on DAG:sensor_demo
+[2026-02-05T14:02:23.528+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:02:23.527+0000] {override.py:1858} INFO - Created Permission View: can delete on DAG:sensor_demo
+[2026-02-05T14:02:23.537+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:02:23.536+0000] {override.py:1858} INFO - Created Permission View: can read on DAG:sensor_demo
+[2026-02-05T14:02:23.538+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:02:23.538+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:02:23.551+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:02:23.551+0000] {dag.py:3111} INFO - Creating ORM DAG for sensor_demo
+[2026-02-05T14:02:23.552+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:02:23.552+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:02:23.578+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.321 seconds
+[2026-02-05T14:02:53.776+0000] {processor.py:161} INFO - Started process (PID=1583) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:02:53.778+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:02:53.780+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:02:53.780+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:02:53.800+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:02:53.842+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:02:53.842+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:02:53.865+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:02:53.865+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:02:53.905+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.137 seconds
+[2026-02-05T14:03:24.533+0000] {processor.py:161} INFO - Started process (PID=1608) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:03:24.534+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:03:24.536+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:03:24.535+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:03:24.554+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:03:24.594+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:03:24.594+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:03:24.611+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:03:24.610+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:03:24.649+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.123 seconds
+[2026-02-05T14:03:55.174+0000] {processor.py:161} INFO - Started process (PID=1633) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:03:55.175+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:03:55.179+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:03:55.179+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:03:55.202+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:03:55.248+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:03:55.247+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:03:55.265+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:03:55.265+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:03:55.300+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.134 seconds
+[2026-02-05T14:04:25.658+0000] {processor.py:161} INFO - Started process (PID=1658) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:04:25.660+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:04:25.662+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:04:25.662+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:04:25.680+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:04:25.719+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:04:25.719+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:04:25.736+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:04:25.736+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:04:25.763+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.112 seconds
+[2026-02-05T14:04:56.489+0000] {processor.py:161} INFO - Started process (PID=1683) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:04:56.490+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:04:56.493+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:04:56.493+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:04:56.515+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:04:56.556+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:04:56.556+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:04:56.575+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:04:56.575+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:04:56.603+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.121 seconds
+[2026-02-05T14:05:27.140+0000] {processor.py:161} INFO - Started process (PID=1708) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:05:27.141+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:05:27.143+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:05:27.143+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:05:27.162+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:05:27.207+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:05:27.206+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:05:27.222+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:05:27.221+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:05:27.250+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.117 seconds
+[2026-02-05T14:05:57.791+0000] {processor.py:161} INFO - Started process (PID=1733) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:05:57.792+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:05:57.795+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:05:57.794+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:05:57.814+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:05:57.854+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:05:57.854+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:05:57.871+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:05:57.870+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:05:57.902+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.117 seconds
+[2026-02-05T14:06:28.484+0000] {processor.py:161} INFO - Started process (PID=1758) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:06:28.486+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:06:28.489+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:06:28.488+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:06:28.512+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:06:28.555+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:06:28.555+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:06:28.572+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:06:28.572+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:06:28.597+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.120 seconds
+[2026-02-05T14:06:59.138+0000] {processor.py:161} INFO - Started process (PID=1787) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:06:59.140+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:06:59.145+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:06:59.144+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:06:59.163+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:06:59.202+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:06:59.201+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:06:59.217+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:06:59.217+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:06:59.252+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.124 seconds
+[2026-02-05T14:07:29.715+0000] {processor.py:161} INFO - Started process (PID=1812) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:07:29.716+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:07:29.718+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:07:29.718+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:07:29.737+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:07:29.778+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:07:29.778+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:07:29.795+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:07:29.795+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:07:29.821+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.112 seconds
+[2026-02-05T14:08:00.283+0000] {processor.py:161} INFO - Started process (PID=1837) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:08:00.284+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:08:00.287+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:08:00.286+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:08:00.303+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:08:00.342+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:08:00.342+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:08:00.357+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:08:00.357+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:08:00.383+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.107 seconds
+[2026-02-05T14:08:31.056+0000] {processor.py:161} INFO - Started process (PID=1862) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:08:31.058+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:08:31.060+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:08:31.060+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:08:31.081+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:08:31.123+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:08:31.123+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:08:31.140+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:08:31.140+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:08:31.168+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.122 seconds
+[2026-02-05T14:09:01.587+0000] {processor.py:161} INFO - Started process (PID=1887) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:09:01.588+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:09:01.591+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:09:01.590+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:09:01.610+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:09:01.655+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:09:01.654+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:09:01.672+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:09:01.672+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:09:01.699+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.121 seconds
+[2026-02-05T14:09:32.380+0000] {processor.py:161} INFO - Started process (PID=1912) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:09:32.381+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:09:32.385+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:09:32.384+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:09:32.407+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:09:32.446+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:09:32.445+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:09:32.463+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:09:32.462+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:09:32.495+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.123 seconds
+[2026-02-05T14:10:03.101+0000] {processor.py:161} INFO - Started process (PID=1937) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:10:03.102+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:10:03.105+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:10:03.104+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:10:03.125+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:10:03.166+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:10:03.166+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:10:03.184+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:10:03.183+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:10:03.214+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.120 seconds
+[2026-02-05T14:10:33.763+0000] {processor.py:161} INFO - Started process (PID=1962) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:10:33.765+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:10:33.768+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:10:33.768+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:10:33.789+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:10:33.830+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:10:33.830+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:10:33.847+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:10:33.846+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:10:33.875+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.119 seconds
+[2026-02-05T14:11:04.429+0000] {processor.py:161} INFO - Started process (PID=1987) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:11:04.431+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:11:04.433+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:11:04.433+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:11:04.453+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:11:04.497+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:11:04.496+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:11:04.514+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:11:04.513+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:11:04.546+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.124 seconds
+[2026-02-05T14:11:35.088+0000] {processor.py:161} INFO - Started process (PID=2012) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:11:35.089+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:11:35.092+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:11:35.091+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:11:35.110+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:11:35.155+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:11:35.154+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:11:35.170+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:11:35.170+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:11:35.197+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.115 seconds
+[2026-02-05T14:12:05.683+0000] {processor.py:161} INFO - Started process (PID=2037) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:12:05.686+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:12:05.688+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:12:05.688+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:12:05.711+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:12:05.763+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:12:05.763+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:12:05.788+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:12:05.787+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:12:05.822+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.148 seconds
+[2026-02-05T14:12:36.548+0000] {processor.py:161} INFO - Started process (PID=2066) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:12:36.549+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:12:36.552+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:12:36.552+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:12:36.571+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:12:36.609+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:12:36.609+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:12:36.625+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:12:36.625+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:12:36.656+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.114 seconds
+[2026-02-05T14:13:07.254+0000] {processor.py:161} INFO - Started process (PID=2091) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:13:07.256+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:13:07.258+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:13:07.257+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:13:07.277+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:13:07.322+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:13:07.321+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:13:07.341+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:13:07.341+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:13:07.368+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.123 seconds
+[2026-02-05T14:13:37.909+0000] {processor.py:161} INFO - Started process (PID=2116) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:13:37.910+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:13:37.912+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:13:37.912+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:13:37.931+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:13:37.975+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:13:37.975+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:13:37.991+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:13:37.991+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:13:38.020+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.119 seconds
+[2026-02-05T14:14:08.594+0000] {processor.py:161} INFO - Started process (PID=2141) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:14:08.595+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:14:08.597+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:14:08.597+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:14:08.616+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:14:08.658+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:14:08.658+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:14:08.673+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:14:08.672+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:14:08.697+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.110 seconds
+[2026-02-05T14:14:39.308+0000] {processor.py:161} INFO - Started process (PID=2166) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:14:39.310+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:14:39.312+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:14:39.312+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:14:39.334+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:14:39.379+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:14:39.378+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:14:39.396+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:14:39.396+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:14:39.423+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.122 seconds
+[2026-02-05T14:15:10.004+0000] {processor.py:161} INFO - Started process (PID=2191) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:15:10.005+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:15:10.011+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:15:10.010+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:15:10.032+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:15:10.077+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:15:10.077+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:15:10.095+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:15:10.094+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:15:10.129+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.133 seconds
+[2026-02-05T14:15:40.640+0000] {processor.py:161} INFO - Started process (PID=2216) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:15:40.642+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:15:40.646+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:15:40.645+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:15:40.667+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:15:40.706+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:15:40.706+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:15:40.721+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:15:40.721+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:15:40.752+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.121 seconds
+[2026-02-05T14:16:11.533+0000] {processor.py:161} INFO - Started process (PID=2241) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:16:11.534+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:16:11.537+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:16:11.536+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:16:11.559+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:16:11.607+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:16:11.606+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:16:11.627+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:16:11.627+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:16:11.657+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.134 seconds
+[2026-02-05T14:16:42.267+0000] {processor.py:161} INFO - Started process (PID=2266) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:16:42.268+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:16:42.270+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:16:42.270+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:16:42.294+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:16:42.332+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:16:42.332+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:16:42.346+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:16:42.346+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:16:42.372+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.113 seconds
+[2026-02-05T14:17:13.153+0000] {processor.py:161} INFO - Started process (PID=2291) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:17:13.154+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:17:13.157+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:17:13.157+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:17:13.180+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:17:13.224+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:17:13.224+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:17:13.243+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:17:13.243+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:17:13.277+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.131 seconds
+[2026-02-05T14:17:43.911+0000] {processor.py:161} INFO - Started process (PID=2316) to work on /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:17:43.912+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/sensor_demo.py for tasks to queue
+[2026-02-05T14:17:43.915+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:17:43.915+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:17:43.934+0000] {processor.py:840} INFO - DAG(s) 'sensor_demo' retrieved from /opt/airflow/dags/sensor_demo.py
+[2026-02-05T14:17:43.970+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:17:43.969+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-02-05T14:17:43.984+0000] {logging_mixin.py:188} INFO - [2026-02-05T14:17:43.984+0000] {dag.py:3947} INFO - Setting next_dagrun for sensor_demo to None, run_after=None
+[2026-02-05T14:17:44.008+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/sensor_demo.py took 0.104 seconds

@@ -1,0 +1,56 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: de_postgres
+    environment:
+      POSTGRES_DB: ${DB_NAME:-de_demo}
+      POSTGRES_USER: ${DB_USER:-de_user}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-de_password}
+    ports:
+      - "${DB_PORT_HOST:-5432}:5432" # left side is host, right side is container
+    volumes:
+      - postgres_data:/var/lib/postgresql/data # persistent volume for postgres data. This volume is going to persist the database files even if the container is removed.
+      - ./sql/seed.sql:/docker-entrypoint-initdb.d/seed.sql:ro # mounting seed.sql to the container to initialize the database with some seed data. docker-entrypoint-initdb.d is a special directory in the official postgres image where any .sql or .sh files placed there will be executed during the initialization of the database.
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER:-de_user} -d ${DB_NAME:-de_demo}"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  etl:
+    build:
+      context: .
+      dockerfile: Dockerfile # specifying the Dockerfile to use for building the etl service image.
+    container_name: de_etl
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_NAME: ${DB_NAME:-de_demo}
+      DB_USER: ${DB_USER:-de_user}
+      DB_PASSWORD: ${DB_PASSWORD:-de_password}
+      CUSTOMERS_CSV: /data/input/customers.csv
+      LOG_LEVEL: INFO
+    volumes:
+      - ./data:/data:ro
+    # For learning: run once and exit
+    command: ["python", "-m", "app.main"]
+
+# Optional: pgAdmin for DB management
+  pgadmin:
+    image: dpage/pgadmin4:8
+    container_name: de_pgadmin
+    profiles: ["tools"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      PGADMIN_DEFAULT_EMAIL: ${PGADMIN_EMAIL:-admin@example.com}
+      PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_PASSWORD:-admin123}
+    ports:
+      - "${PGADMIN_PORT_HOST:-5050}:80"
+
+volumes:
+  postgres_data:
